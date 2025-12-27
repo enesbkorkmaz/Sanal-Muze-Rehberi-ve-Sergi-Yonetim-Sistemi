@@ -1,4 +1,4 @@
-# 🏛️ Sanal Müze Rehberi ve Sergi Yönetim Sistemi
+#  Sanal Müze Rehberi ve Sergi Yönetim Sistemi
 
 **Takım:** KEYCODE
 **Ders:** Yapısal Programlama
